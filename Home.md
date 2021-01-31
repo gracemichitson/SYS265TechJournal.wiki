@@ -1,7 +1,11 @@
 # SYS 265 Tech Journal
 ## Grace Michitson
 
-## Lab 00 Week 1 
+## Lab 00 Week 1 1/30/21
+* [Lab Overview](https://docs.google.com/document/d/1JdoUgWs7obDHrJfRAtmzxTBbNifgAnoJHji9P9-tCOo/edit?usp=sharing)
+
+* [Personal Lab](https://docs.google.com/document/d/1OX8HyXbe-WJ9jtzTGi0iWToeMbloYCm_x4VmQShpHU4/edit?usp=sharing)
+
 Lab00 Overview: Configure Ad01, FW01, MGMT01 and WKS01. This took about 3 hours to do. I had three obstacles during this time:
 
 1. Connecting to PFSense. I troubleshooted this by going back to my firewall configurations. Once I realized the firewall wasn't the issue, I moved onto the configuration of the IPv4 address and DNS Server. I found out that my configuration did not save, problem solved.
